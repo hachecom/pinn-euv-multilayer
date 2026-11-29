@@ -23,7 +23,7 @@ Texto extraído con `pdftotext -layout` a `data/interim/text/` (derivado; no se 
 | Eb2 | E5A | 48.5 ± 0.1 | 48.0 ± 3.7 | 0.59 ± 0.05 | 0.43 ± 0.02 |
 | Eb3 | E7B | 102.9 ± 0.1 | 102.0 ± 0.8 | 0.69 ± 0.02 | 0.54 ± 0.02 |
 
-⚠ La Tabla 5.1 (pág. PDF 59) sale desordenada en la extracción; la asignación fila↔muestra de arriba sigue el texto (Eb1 = 22.7 nm, …) pero **hay que verificarla visualmente**. La correspondencia Eb1/Eb2/Eb3 ↔ E6B/E5A/E7B también es inferida por espesor: confirmar.
+✔ Tabla 5.1 (pág. PDF 59) verificada contra la imagen: la tabla de arriba es correcta. La correspondencia Eb1/Eb2/Eb3 ↔ E6B/E5A/E7B quedó confirmada en las imágenes por espesor (22.7/48.5/102.9 nm), rugosidad y orden de los paneles AFM (SPIE Tabla 2, pág. 3, y Fig. 1).
 
 **Bicapas (Cap. 3.4.3, 6.9.5)** — Ti/Cr/Si y TiO2/Sc/Si, e-beam, T_dep ≈ 40–50 °C. Espesores "aproximados, incertidumbre ~1 nm, no caracterizados rigurosamente".
 
@@ -65,7 +65,7 @@ Texto extraído con `pdftotext -layout` a `data/interim/text/` (derivado; no se 
 | Espesor, rugosidad por muestra | Tesis Tabla 5.1; SPIE Tabla 2; OE Tabla 1 | Parámetros fijos del modelo (con su error) |
 | Parámetros de depósito | Tesis 3.4; SPIE Tabla 1 | Contexto |
 
-⚠ Noté en SPIE Tabla 3 que las filas de E5A y E7B parecen idénticas en n y k (¿error de tabla o de la extracción?). Hay que mirarla en la imagen antes de usarla.
+⚠ Verificado en la imagen (SPIE pág. 8): las filas de E5A y E7B tienen **n y k idénticos** (solo difieren algunas incertidumbres). Es del paper, no de la extracción; probable copia. No usarlas como datos independientes.
 
 ### Figuras con **curvas R(θ)** — lo único parecido a datos crudos (`digitizable`)
 | Figura | Pág. PDF | Contenido | Prioridad |
