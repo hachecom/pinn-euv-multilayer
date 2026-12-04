@@ -28,6 +28,8 @@
 - Antes de la Fase 1: crear `docs/learning/` con (a) repaso de Fase 0 (reflectancia, Fresnel/Parratt, Névot–Croce, FOM en ln R, modelo de ruido, identificabilidad) y (b) `glossary.md`. Un archivo por concepto; actualizar al cierre de cada fase.
 - Cada fase termina con repaso + checkpoint antes de avanzar.
 
+- (2026-12-04) Repaso de Fase 0 escrito en `docs/learning/`: `00_repaso_fase0.md` (índice), conceptos 01 a 06 (Fresnel, Parratt, Névot–Croce, FOM en ln R, modelo de ruido, identificabilidad) y `glossary.md`. Cada concepto trae preguntas de predicción con respuestas desplegables. Pendiente: que la autora las responda y marque dudas.
+
 ### Pendiente (Fase 0)
 - Instalar PyTorch CPU (extra `torch`) al empezar la Fase 2; `pre-commit install` y MLflow pendientes; elegir licencia.
 - Verificar visualmente Tablas 3.1 y 3.2 (págs. PDF 44–45; ya rasterizadas).
