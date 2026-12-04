@@ -1,6 +1,6 @@
 # PROGRESS
 
-## Estado (2026-11-28) — Fase 0 en curso
+## Estado (2026-12-04) — Fase 0 casi cerrada; siguiente: repaso `docs/learning/` y Fase 1
 
 ### Hecho
 - Regla de idioma agregada a `CLAUDE.md` (conversación en español; todo lo publicable en inglés).
@@ -20,6 +20,13 @@
 
 ### Decisiones
 - `PROGRESS.md` y `docs/` internos van en español; `data/PROVENANCE.md`, README, código y todo lo público, en inglés.
+- (2026-12-04) **Un solo repo** (`pinn-euv-multilayer`) y **alcance condensado**: ver `CLAUDE.md`, secciones "Repositorios previstos" y "Alcance condensado". Se mantienen checkpoints y explicaciones previas al código.
+- (2026-12-04) Acción de la autora, en paralelo: pedir permiso a coautores, institución y editoriales (OE/SPIE) para publicar datos derivados de la tesis.
+
+### Objetivo transversal: aprendizaje (no olvidar)
+- Que Antonela pueda **repasar lo hecho, entender la física y seguir paso a paso la construcción de la PINN**.
+- Antes de la Fase 1: crear `docs/learning/` con (a) repaso de Fase 0 (reflectancia, Fresnel/Parratt, Névot–Croce, FOM en ln R, modelo de ruido, identificabilidad) y (b) `glossary.md`. Un archivo por concepto; actualizar al cierre de cada fase.
+- Cada fase termina con repaso + checkpoint antes de avanzar.
 
 ### Pendiente (Fase 0)
 - Instalar PyTorch CPU (extra `torch`) al empezar la Fase 2; `pre-commit install` y MLflow pendientes; elegir licencia.

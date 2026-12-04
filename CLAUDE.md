@@ -95,6 +95,13 @@ Aplicar los métodos a los datos extraídos de la tesis. Comparar con los valore
 - Guion de una presentación técnica de 15 minutos para entrevistas.
 
 ## Repositorios previstos (proponé y confirmá conmigo antes de crearlos)
-- `pinn-fundamentals`: aprendizaje desde cero, notebooks didácticos (Fase 2).
-- `euv-reflectivity-torch`: forward model diferenciable de multicapas, como librería reutilizable con tests (Fase 3).
-- `pinn-euv-multilayer`: investigación principal, comparación de métodos, datos de la tesis y paper (Fases 4 a 6).
+**Decisión 2026-12-04: un solo repositorio, `pinn-euv-multilayer`** (`github.com/hachecom/pinn-euv-multilayer`), con `src/pinn_euv/` (forward model, PINN, inversión), `notebooks/` (Fase 2) y `paper/`. Los repos `pinn-fundamentals` y `euv-reflectivity-torch` quedan descartados por ahora; se pueden extraer más adelante si el proyecto lo justifica.
+
+## Alcance condensado (decisión 2026-12-04)
+Objetivo: terminar el repo antes, sin perder lo esencial ni el aprendizaje (los checkpoints y las explicaciones previas al código se mantienen, más cortos).
+- **Fase 1:** un solo `docs/literature.md` enfocado (~10–15 fuentes verificadas con link y licencia).
+- **Fase 2:** 3 notebooks: ODE directo + inverso, Poisson 1D, Helmholtz 1D estratificado. Burgers opcional.
+- **Fase 4:** clásico, differentiable physics y red amortizada; la PINN genuina solo si pasa una prueba de viabilidad previa.
+- **Fase 5:** digitizar primero la Fig. 5.18 (454.2 eV, tres muestras); Figs. 5.10 y 5.11 solo si hace falta.
+- **Fases 6–7:** estructura del paper y resumen de una página; viñetas de CV y guion de charla después de tener resultados.
+- **En paralelo:** gestionar ya el permiso de coautores, institución y editoriales para publicar datos derivados de la tesis.
