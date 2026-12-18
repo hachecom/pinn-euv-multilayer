@@ -14,4 +14,4 @@ pytest
 
 ## Data
 
-Raw data derived from a PhD thesis is not included in this repository.
+Raw data derived from my own PhD thesis is not included in this repository.

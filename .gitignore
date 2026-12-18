@@ -8,3 +8,8 @@ __pycache__/
 .pytest_cache/
 mlruns/
 *.egg-info/
+
+# Private working files (never published)
+notes/
+PROGRESS.md
+CLAUDE.md

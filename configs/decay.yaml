@@ -1,0 +1,9 @@
+seed: 0
+rate: 2.0
+t_max: 2.0
+n_collocation: 100
+width: 32
+depth: 3
+lr: 0.001
+rate_lr: 0.01
+steps: 5000
